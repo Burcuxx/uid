@@ -1,0 +1,44 @@
+{
+  "name": "uid-lite",
+  "version": "1.0.0",
+  "description": "Tiny, secure, URL-safe unique ID generator with zero dependencies",
+  "keywords": [
+    "uid",
+    "id",
+    "unique",
+    "random",
+    "generator",
+    "url-safe",
+    "crypto"
+  ],
+  "author": "Burcu Ozcan (https://github.com/burcuxx)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/burcuxx/uid.git"
+  },
+  "homepage": "https://github.com/burcuxx/uid#readme",
+  "bugs": "https://github.com/burcuxx/uid/issues",
+  "type": "module",
+  "exports": {
+    "types": "./dist/index.d.ts",
+    "default": "./dist/index.js"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "pretest": "npm run build",
+    "test": "node --test",
+    "prepack": "npm test"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
